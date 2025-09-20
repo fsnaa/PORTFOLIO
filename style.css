@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  background-color: black;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background-color: black;
+  box-shadow: 0 4px 10px rgba(185, 167, 167, 0.5); 
+}
+.navbar a {
+  
+  color: whitesmoke;
+  font-size: 14px;
+  font-weight: 600;
+}
+.navbar .navbar-brand:hover,
+.navbar .navbar-nav .nav-link:hover {
+  color: gray;
+}
+
+/* Landing */
+.landing-sec {
+  height: 100vh;
+  margin-top: 150px;
+}
+.landing-sec h3 {
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+}
+.landing-sec h2 {
+  background-image: linear-gradient(to right, #2b2b2b, #b0b0b0);
+   -webkit-background-clip: text; 
+  -webkit-text-fill-color: transparent;
+  font-size: 40px;
+}
+.landing-sec p {
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+}
+.landing-sec .btn {
+  background-image: linear-gradient(to right, #2b2b2b, #b0b0b0);
+  color: white;
+  width: 150px;
+  border-color: black;
+  font-weight: 800;
+  border-radius: 10px;
+}
+
+/* About */
+.AboutMe {
+  padding-top: 40px;
+  padding-bottom: 50px;
+}
+.AboutMe h1 {
+  color: white;
+  font-size: 40px;
+  font-weight: 500;
+  padding-bottom: 40px;
+}
+.AboutMe h2,
+.AboutMe h3,
+.AboutMe p {
+  color: gray;
+}
+
+
+.progress-bar {
+  background-color: white;
+  width: 0;                 /* start collapsed */
+  height: 20px;
+  border-radius: 5px;
+  animation-fill-mode: forwards;
+  animation-duration: 2s;
+  animation-timing-function: ease-in-out;
+  color: white;
+}
+.mb10{
+  margin-top: 500px;
+  margin-bottom: 500px;
+}
+.mb-4{
+  margin-top: 400px;
+  background: linear-gradient(to right, #000000, #333333, #5f5b5b);
+}
+.mb-1{
+    color:gray;
+}
+.m2{
+    color:rgb(67, 66, 66);
+    
+}
+
+/* Individual target widths */
+.html-skill       { animation-name: htmlFill; }
+.css-skill        { animation-name: cssFill; }
+.js-skill         { animation-name: jsFill; }
+.responsive-skill { animation-name: responsiveFill; }
+.git-skill        { animation-name: gitFill; }
+
+/* Keyframes for each percentage */
+@keyframes htmlFill       { to { width: 80%; } }
+@keyframes cssFill        { to { width: 75%; } }
+@keyframes jsFill         { to { width: 75%; } }
+@keyframes responsiveFill { to { width: 60%; } }
+@keyframes gitFill        { to { width: 50%; } }
+.mb-4{
+  margin-bottom: 300px;
+  align-items: center;
+}
+
+.mb-5 {
+    margin-top: 200px;
+}
+
+.mb-5 h1{
+    color: white;
+}
+.profile-pic {
+  width: 400px;              
+  height: 400px;          
+  object-fit: cover;         
+  border-radius: 50%;        
+  box-shadow: 0 8px 20px rgba(185, 167, 167, 0.5); 
+  display: block;
+  margin: 0 auto;            /
+}
+
+body { background-color: #000; }
+
+.project-card img {
+  transition: 0.4s ease;
+}
+
+.project-card:hover img {
+  opacity: 0.3;
+}
+
+.project-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  color: #fff;
+  border-radius: 0.5rem;
+}
+#projects{
+  margin-bottom: 400px;
+
+}
+.project-card:hover .project-overlay {
+  opacity: 1;
+}
+.project-card2:hover {
+  opacity: 1;
+}
+.mb h2{
+  color: white;
+}
+
+#projects h2 {
+  display: flex;
+  justify-content: center;
+  color:whitesmoke;
+  background: linear-gradient(to right, #000000, #333333, #5f5b5b);
+}
+
+
+
+/* Footer */
+.footer-sec h1 {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  padding-bottom: 40px;
+  color: white;
+
+}
+.footer-sec i {
+  color: #a1a1a1;
+  font-size: 20px;
+  margin-right: 5px;
+  padding: 0 5px;
+}
+.footer-sec i:hover {
+  color: white;
+}
+.img2{
+  height:250px;
+}
